@@ -20,6 +20,7 @@ dedicated repository.
 | [`puffy-3d-text-renderer`](puffy-3d-text-renderer/)                       | Prototype            | Browser-based 3D text renderer with fonts, gradients, and lighting controls       |
 | [`react-chat-pet-companion`](react-chat-pet-companion/)                   | Design               | Animated sprite companion driven by React chat events                             |
 | [`robotic-companies`](robotic-companies/)                                 | Research             | Search process for promising European robotics, energy, and minerals startups     |
+| [`satirical-video-lab`](satirical-video-lab/)                             | Creative experiments / local benchmark | Short AI-generated satire, reproducible video-model/quant tests, and potential Walnut.tv publishing |
 | [`tauri-gentle-desktop-app-v1`](tauri-gentle-desktop-app-v1/)             | Plan                 | Local desktop podcast editor with transcript-based audio editing                  |
 | [`trade-annotations-dashboard`](trade-annotations-dashboard/)             | Design               | Lightyear trade annotations for TradingView charts                                |
 | [`twitter-engagement-analysis`](twitter-engagement-analysis/)             | Prototype            | Analysis of the accounts and posts a user engages with most on X                  |

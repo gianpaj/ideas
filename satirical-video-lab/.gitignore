@@ -1,0 +1,11 @@
+# Keep heavy runtime/model/generated artifacts outside the ideas repository.
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.mp4
+*.avi
+*.webm
+build/
+.venv/
