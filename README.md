@@ -9,6 +9,7 @@ dedicated repository.
 | Idea                                                                      | Stage                | Purpose                                                                           |
 | ------------------------------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------- |
 | [`brrra`](brrra/)                                                         | Design               | Privacy-first Android push notifications delivered through a webhook              |
+| [`developer-mentorship-marketplace`](developer-mentorship-marketplace/)   | Research             | Coding agents escalate to vetted human experts; compared against code bounties    |
 | [`driver-voice-companion`](driver-voice-companion/)                       | Idea / validation    | Hands-free, GPS-aware AI voice assistant and companion for professional drivers   |
 | [`expressive-voice-models`](expressive-voice-models/)                     | TTS research / roar pilot | Custom TTS fine-tuning/LoRA, datasets, codecs and non-speech/animal-sound controls; agent LLM benchmarks live in local-voice-agent |
 | [`fax-in-the-era-of-ai`](fax-in-the-era-of-ai/)                           | Live prototype       | Independent tones-only audio endpoints, clock/delay tests, DTMF/FSK research and receptionist concept    |
