@@ -71,19 +71,76 @@ help rather than access. Expect a small business at MentorCruise scale
    source of demand, and the only new source in sight is agents getting
    stuck.
 
-## 3. Where they differ, and why mentorship wins
+## 3. Why mentorship wins
 
-- **Mentorship has 40x the market** by revenue TAM, and a live incumbent
-  earning about $0.5M a year against Algora's ~$35K.
-- **Recurring relationships beat one-off tasks.** Bounties never became
-  repeat behaviour. Mentorships last about three months on median.
-- **Easier settlement.** A timed session or a reviewed answer needs no LLM
-  judge, validator network or merge oracle. GH Bounty built all three and
-  still had no users.
-- **The agent channel faces the other way.** In bounties, agents are supply
-  and they flood the market. In the mentorship plan, agents bring demand by
-  escalating to humans. That doesn't flood the scarce side, provided a funded
-  human account stands behind each escalation.
+"Wins" means it is less bad. Mentorship is weak too, but it fails less in
+five ways.
+
+1. **About 40 times bigger, and an incumbent proves the market exists.**
+   - Mentorship's base case is about $39M a year in platform revenue.
+     Open-source bounties come to about $0.9M.
+   - MentorCruise earns about $0.5M a year from mentees paying their own
+     money.
+   - Algora, the best bounty platform, made at most about $35K a year in fees
+     before it moved to recruiting.
+2. **Each sale earns more, and customers come back.**
+   - A $160 monthly mentorship plan earns the platform about $27 a month, and
+     the median mentorship lasts 94 days. A median $40 bounty earns $3.60
+     once.
+   - Gitcoin's founder called bounties "transactional" gig work that never
+     became repeat behaviour.
+   - Repeat customers pay back the cost of acquiring them. Bounties never got
+     any.
+3. **The person paying is the one who benefits.**
+   - Mentees pay for their own help.
+   - Most bounty money at its peak came from blockchain foundations buying
+     developer attention for their chain, not from anyone who needed the
+     code. OnlyDust ($18M paid) and early Gitcoin (about 95% funded by one
+     ConsenSys founder) both stopped when the funder stopped caring.
+4. **Agents hurt bounties from both sides, but mentorship from only one.**
+   - Bounties:
+     - Agents flood the solver side, with about 17 claim PRs per new bounty
+       in 2026.
+     - Repo owners' own agents take the small tasks, so fewer get posted.
+     - The scarce input is maintainers' review time. Agents overload it, and
+       no platform can produce more of it.
+   - Mentorship:
+     - Agents eat the cheap end of demand, quick "unblock my bug" help.
+     - What mentors sell is judgement and accountability, which agents make
+       more valuable, not less.
+     - Agents could also bring demand when they get stuck and escalate to a
+       human. In bounties, agents are only ever more supply. Escalations
+       don't flood the experts if a funded human account stands behind each
+       one.
+5. **It is easier to settle who gets paid.**
+   - "A 30-minute session happened" or "the expert reviewed this" is easy to
+     settle.
+   - "Did this PR solve the issue?" needs a merge, a test oracle or an AI
+     judge. GH Bounty built an AI judge and a validator network and still had
+     no users.
+   - Disputes and escrow are where bounty platforms broke trust: Bountysource
+     went insolvent holding users' money.
+
+**Where bounties are stronger:**
+
+- **Leakage.** Once a mentor and mentee meet, they can move off-platform.
+  Bounties tie payment to a specific merged fix.
+- **Measurable output.** Tests either pass or they don't. Mentorship
+  outcomes are fuzzy and harder to charge for by result.
+- **Security bounties.** HackerOne alone pays out $89M a year, a bigger
+  business than mentorship, but it runs on compliance budgets that general
+  code work doesn't have.
+
+**What would change the call:** companies in private repos paying $500 or more
+per verified fix, the way Expensify runs its closed program. That would be
+managed outsourcing with agent-first triage, not a bounty marketplace, and
+Upwork and the buyer's own agents already compete for it.
+
+**Confidence.** Both market sizes rest on guessed inputs. Mentorship assumes
+2% of English-speaking developers pay for help each year; bounties assume
+about 2,000 paying posters. Each estimate roughly agrees with what its
+incumbents actually earn. That makes the 40-times gap more trustworthy than
+either absolute number.
 
 ## 4. Recommendation: the mentorship wedge with bounty mechanics
 
