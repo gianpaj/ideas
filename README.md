@@ -15,6 +15,7 @@ dedicated repository.
 | [`expressive-voice-models`](expressive-voice-models/)                     | TTS research / roar pilot | Custom TTS fine-tuning/LoRA, datasets, codecs and non-speech/animal-sound controls; agent LLM benchmarks live in local-voice-agent |
 | [`fax-in-the-era-of-ai`](fax-in-the-era-of-ai/)                           | Live prototype       | Independent tones-only audio endpoints, clock/delay tests, DTMF/FSK research and receptionist concept    |
 | [`founder-accountability-coach`](founder-accountability-coach/)             | Concept / MLP design | Proactive OpenClaw coach for founder focus, weekly commitments, and wellbeing      |
+| [`griefbot`](griefbot/)                                                   | MVP design           | Voice-first AI companion for remembering a loved one, built from what they left   |
 | [`hatch-pet-local-orchestrator`](hatch-pet-local-orchestrator/)           | Design               | Local workflow for preparing, validating, and packaging Hatch Pet sprite atlases  |
 | [`multi-city-property-visualization`](multi-city-property-visualization/) | Design               | 3D comparison of property markets across cities                                   |
 | [`multiplayer-agent-docs`](multiplayer-agent-docs/)                       | Concept / MLP plan   | Shared thread where people and an agent co-write plans, each change linked to the turn behind it |
