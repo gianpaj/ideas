@@ -35,3 +35,9 @@ Rebuild with Blender 5.2 using `build_scene.py`. Run `capture_viewports.py`
 inside Blender's UI to save the three camera viewport images.
 `animate_opening.py` adds the motion to the static model and saves a
 separate project. `export_animation.py` captures its frames for MP4 encoding.
+
+The [hardware experiment log](notes/2026-11-30-experiment-log.md) covers
+full-length leash storage, latch travel, snagging and one-handed pickup.
+
+The [full-length sleeve experiment](experiments/sleeve-pull/README.md)
+includes a [slow-motion payout replay](experiments/sleeve-pull/replay.html).

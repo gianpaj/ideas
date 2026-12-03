@@ -8,6 +8,7 @@ dedicated repository.
 
 | Idea                                                                      | Stage                | Purpose                                                                           |
 | ------------------------------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------- |
+| [`atom-echo-voice-puck`](atom-echo-voice-puck/)                           | Plan                 | Push-to-talk ATOM Echo mic and Home Mini Bluetooth speaker for local-voice-agent  |
 | [`brrra`](brrra/)                                                         | Design               | Privacy-first Android push notifications delivered through a webhook              |
 | [`developer-mentorship-marketplace`](developer-mentorship-marketplace/)   | Research             | Coding agents escalate to vetted human experts; compared against code bounties    |
 | [`driver-voice-companion`](driver-voice-companion/)                       | Idea / validation    | Hands-free, GPS-aware AI voice assistant and companion for professional drivers   |
