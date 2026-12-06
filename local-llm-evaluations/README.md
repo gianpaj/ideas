@@ -50,6 +50,13 @@ and uses successful responses with>20generatedtokens. Cached tiny-prompt first-t
 latency is not general uncached latency. Process I/O is not solely PLE traffic;
 machine-wide swap changes are not model-only.
 
+### Cleanup status
+
+Both quantizations and their shared PLE weights were deleted after publication
+at the user’s request, freeing approximately **48.14 GB**. Reports and raw evidence
+were preserved; see [cleanup details](CLEANUP.md). Reproduction requires downloading
+the pinned weights again.
+
 ### Reproduce and inspect
 
 Start with the runbook. Per-result configs pin artifacts/hashes, runtime release
