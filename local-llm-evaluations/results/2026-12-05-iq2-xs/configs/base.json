@@ -1,0 +1,53 @@
+{
+  "job_name": "qwen4-iq2xs-32k-ssd",
+  "jobs_dir": "${RUN_ROOT}/runs/qwen4-iq2xs-32k-ssd/jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "retry": {
+    "max_retries": 0
+  },
+  "environment": {
+    "type": "docker",
+    "delete": true,
+    "mounts": [
+      {
+        "source": "${BENCH_ROOT}/container-cache",
+        "target": "/root/.cache/uv",
+        "type": "bind"
+      },
+      {
+        "source": "${BENCH_ROOT}/agent-overrides.txt",
+        "target": "/bench-config/agent-overrides.txt",
+        "type": "bind",
+        "read_only": true
+      },
+      {
+        "source": "${BENCH_ROOT}/agent-requirements.lock",
+        "target": "/bench-config/agent-requirements.lock",
+        "type": "bind",
+        "read_only": true
+      }
+    ],
+    "env": {
+      "UV_OVERRIDE": "/bench-config/agent-overrides.txt",
+      "UV_CONSTRAINT": "/bench-config/agent-requirements.lock"
+    }
+  },
+  "datasets": [
+    {
+      "path": "${BENCH_ROOT}/vendor/dataset/datasets/aider_polyglot",
+      "task_names": [
+        "polyglot_python_beer-song",
+        "polyglot_python_bottle-song",
+        "polyglot_python_bowling",
+        "polyglot_python_dot-dsl",
+        "polyglot_python_pig-latin",
+        "polyglot_python_react",
+        "polyglot_python_robot-name",
+        "polyglot_python_transpose",
+        "polyglot_python_variable-length-quantity",
+        "polyglot_python_zipper"
+      ]
+    }
+  ]
+}

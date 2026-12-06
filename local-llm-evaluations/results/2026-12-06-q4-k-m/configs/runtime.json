@@ -1,0 +1,17 @@
+{
+  "tag": "b13019",
+  "assets": [
+    {
+      "name": "cudart-llama-b13019-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13019/cudart-llama-b13019-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "sha256": "10a4946cb45eb2fbd1ca16bcb091cc7107b95b24a9bd2a0084b277fe05df9ac8",
+      "size": 594379584
+    },
+    {
+      "name": "llama-b13019-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13019/llama-b13019-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "sha256": "290c150edfddbebb24fee5d830cbcd828e505cd74921bd46226a7e7c68830cf9",
+      "size": 229945710
+    }
+  ]
+}

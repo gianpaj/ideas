@@ -1,0 +1,18 @@
+{
+  "quant": "UD-Q4_K_M",
+  "cpu_moe_layers": 18,
+  "gpu_tensor_gib_estimate": 13.4445,
+  "host_expert_gib_estimate": 8.03125,
+  "context": 32768,
+  "ple_mode": "lazy SSD mmap CPU override",
+  "cache_ram_mib": 1024,
+  "context_checkpoints": 8,
+  "differences_from_iq2": [
+    "4-bit main weights instead of IQ2_XS",
+    "18CPU expert layers instead of all experts GPU",
+    "CPU prompt cache1024MiB instead of default8192MiB",
+    "8context checkpoints instead of default32"
+  ],
+  "why_cache_changed": "Host exec memory limit and additional8GiBCPUexperts; reduces preventable host cache pressure. This affects timing/cache behavior and is not an identical-settings comparison.",
+  "task_budgets_changed": false
+}

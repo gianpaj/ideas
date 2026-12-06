@@ -17,6 +17,7 @@ dedicated repository.
 | [`founder-accountability-coach`](founder-accountability-coach/)             | Concept / MLP design | Proactive OpenClaw coach for founder focus, weekly commitments, and wellbeing      |
 | [`griefbot`](griefbot/)                                                   | MVP design           | Voice-first AI companion for remembering a loved one, built from what they left   |
 | [`hatch-pet-local-orchestrator`](hatch-pet-local-orchestrator/)           | Design               | Local workflow for preparing, validating, and packaging Hatch Pet sprite atlases  |
+| [`local-llm-evaluations`](local-llm-evaluations/) | Measured hardware / quantization study | Qwen4 IQ2 versus Q4 on RTX4060Ti16GB: offload, reproducible coding pilot, latency and resource evidence |
 | [`multi-city-property-visualization`](multi-city-property-visualization/) | Design               | 3D comparison of property markets across cities                                   |
 | [`multiplayer-agent-docs`](multiplayer-agent-docs/)                       | Concept / MLP plan   | Shared thread where people and an agent co-write plans, each change linked to the turn behind it |
 | [`photos-only-app`](photos-only-app/)                                     | Research             | Paid, ad-free social network limited to photo posts                               |

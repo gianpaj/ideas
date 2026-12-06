@@ -1,0 +1,255 @@
+{
+  "scope": "User-requested hardware and quantization study; private machine paths replaced with placeholders. Raw benchmark evidence retained locally and delivered privately, not uploaded with model weights.",
+  "files": [
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "REPORT.md",
+      "destination": "results/2026-12-05-iq2-xs/REPORT.md",
+      "source_bytes": 4710,
+      "source_sha256": "5f5d4f7d13bc3a9dd35f04cc80c7158568138ff5f4fcc00e18e01d317d40f2d7",
+      "export_bytes": 4710,
+      "export_sha256": "5f5d4f7d13bc3a9dd35f04cc80c7158568138ff5f4fcc00e18e01d317d40f2d7",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "summary.json",
+      "destination": "results/2026-12-05-iq2-xs/summary.json",
+      "source_bytes": 11915,
+      "source_sha256": "2fa4c9a9d9dfb006bac35ecf1da5b24237dab1852a2c96ffc50c7033730cfe6d",
+      "export_bytes": 11915,
+      "export_sha256": "2fa4c9a9d9dfb006bac35ecf1da5b24237dab1852a2c96ffc50c7033730cfe6d",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "task-results.csv",
+      "destination": "results/2026-12-05-iq2-xs/task-results.csv",
+      "source_bytes": 1434,
+      "source_sha256": "9d7eb3d9753d7035d61e021908277fddeec22ec74b7ce88de0b4eaa067b0b958",
+      "export_bytes": 1423,
+      "export_sha256": "59d94d6ebc57a3ee23a3d24de1bd3e6c45e06d871763329cb804ebdc775c2f33",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "configs/models.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/models.json",
+      "source_bytes": 595,
+      "source_sha256": "8ced3cdace39d628ed8b46d12607797f00fc7c17a392085b51340f37620f02ef",
+      "export_bytes": 595,
+      "export_sha256": "8ced3cdace39d628ed8b46d12607797f00fc7c17a392085b51340f37620f02ef",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "configs/runtime.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/runtime.json",
+      "source_bytes": 667,
+      "source_sha256": "88cee26f463301cde29b161e54c2ae04a7acc074139a4d523d1289206f0ae354",
+      "export_bytes": 667,
+      "export_sha256": "88cee26f463301cde29b161e54c2ae04a7acc074139a4d523d1289206f0ae354",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "configs/baseline-suite.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/baseline-suite.json",
+      "source_bytes": 2838,
+      "source_sha256": "fe8dc6f26023056dc220bc6998917c01d0afb3b5732482415dfcc4ad440f3d07",
+      "export_bytes": 2838,
+      "export_sha256": "fe8dc6f26023056dc220bc6998917c01d0afb3b5732482415dfcc4ad440f3d07",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "configs/task-file-sha256.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/task-file-sha256.json",
+      "source_bytes": 17036,
+      "source_sha256": "f973f51e994f25afe422a92e4e9996a452b35d11f88a4c5b2f0bb7eea6364362",
+      "export_bytes": 17036,
+      "export_sha256": "f973f51e994f25afe422a92e4e9996a452b35d11f88a4c5b2f0bb7eea6364362",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "configs/latency-tests.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/latency-tests.json",
+      "source_bytes": 1582,
+      "source_sha256": "6730ad5aa6722b6fffdef754749a988cc3ed5652552d561c94aaedb0732723a8",
+      "export_bytes": 1582,
+      "export_sha256": "6730ad5aa6722b6fffdef754749a988cc3ed5652552d561c94aaedb0732723a8",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "runs/qwen4-iq2xs-32k-ssd/server-command.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/server-command.json",
+      "source_bytes": 692,
+      "source_sha256": "ee5f2a7a62649249960e58a25125ae1f15ce27a0a53a82c08925b12c9257d976",
+      "export_bytes": 610,
+      "export_sha256": "909260f548b3be757958a22acf36c8148013b89c0b73faadea2fc8135be9aa24",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "runs/qwen4-iq2xs-32k-ssd/agent.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/agent.json",
+      "source_bytes": 822,
+      "source_sha256": "4bd233679cdd693e5e5592bfa5213c7d0c96ac2845e6690744f62cc3de1c90b5",
+      "export_bytes": 822,
+      "export_sha256": "4bd233679cdd693e5e5592bfa5213c7d0c96ac2845e6690744f62cc3de1c90b5",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "runs/qwen4-iq2xs-32k-ssd/base.json",
+      "destination": "results/2026-12-05-iq2-xs/configs/base.json",
+      "source_bytes": 1701,
+      "source_sha256": "6370a4d9d62a991acefd88fc9cbbfb9e982b8ab7f0a3a5473250eb2716fb8657",
+      "export_bytes": 1412,
+      "export_sha256": "a9f4d036e06b6f5629c2b0ec5ea4aeea9235f0bbfbd5d12e71a738155564652d",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "REPORT.md",
+      "destination": "results/2026-12-06-q4-k-m/REPORT.md",
+      "source_bytes": 6690,
+      "source_sha256": "75d8f81b9aeb1dccd35ad169ab0d3ecae9f9dda7a65b0e0b78a79f952f687682",
+      "export_bytes": 6690,
+      "export_sha256": "75d8f81b9aeb1dccd35ad169ab0d3ecae9f9dda7a65b0e0b78a79f952f687682",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "summary.json",
+      "destination": "results/2026-12-06-q4-k-m/summary.json",
+      "source_bytes": 12412,
+      "source_sha256": "34558c62fce3bc43330f5e572ad8e8e244c81c083fb5632fa82cf8af81385343",
+      "export_bytes": 12412,
+      "export_sha256": "34558c62fce3bc43330f5e572ad8e8e244c81c083fb5632fa82cf8af81385343",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "task-results.csv",
+      "destination": "results/2026-12-06-q4-k-m/task-results.csv",
+      "source_bytes": 1345,
+      "source_sha256": "064f790912d419a8d404013407a5bffea9a81c278b2d1f38403b5b7f3245ebad",
+      "export_bytes": 1334,
+      "export_sha256": "802542782964fce0c0b25836b0a93178aaf693bf872f33cc795730de7c42f27e",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "comparison.csv",
+      "destination": "results/2026-12-06-q4-k-m/comparison.csv",
+      "source_bytes": 913,
+      "source_sha256": "288888a3ad731c45d8a6ac980011f5d847ceca24703a7f500d81202b0d486115",
+      "export_bytes": 902,
+      "export_sha256": "08e1af0835abe50b3d2dd58f321ebf3f37f49cce33d91722763532b5853ca7cc",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/models.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/models.json",
+      "source_bytes": 624,
+      "source_sha256": "fa996ca7f1fee5d803978abe7ce1e9fc0990a5348a9d096bc4154b7b690af1df",
+      "export_bytes": 624,
+      "export_sha256": "fa996ca7f1fee5d803978abe7ce1e9fc0990a5348a9d096bc4154b7b690af1df",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/runtime.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/runtime.json",
+      "source_bytes": 667,
+      "source_sha256": "88cee26f463301cde29b161e54c2ae04a7acc074139a4d523d1289206f0ae354",
+      "export_bytes": 667,
+      "export_sha256": "88cee26f463301cde29b161e54c2ae04a7acc074139a4d523d1289206f0ae354",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/baseline-suite.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/baseline-suite.json",
+      "source_bytes": 2838,
+      "source_sha256": "fe8dc6f26023056dc220bc6998917c01d0afb3b5732482415dfcc4ad440f3d07",
+      "export_bytes": 2838,
+      "export_sha256": "fe8dc6f26023056dc220bc6998917c01d0afb3b5732482415dfcc4ad440f3d07",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/task-file-sha256.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/task-file-sha256.json",
+      "source_bytes": 17036,
+      "source_sha256": "f973f51e994f25afe422a92e4e9996a452b35d11f88a4c5b2f0bb7eea6364362",
+      "export_bytes": 17036,
+      "export_sha256": "f973f51e994f25afe422a92e4e9996a452b35d11f88a4c5b2f0bb7eea6364362",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/latency-tests.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/latency-tests.json",
+      "source_bytes": 1582,
+      "source_sha256": "6730ad5aa6722b6fffdef754749a988cc3ed5652552d561c94aaedb0732723a8",
+      "export_bytes": 1582,
+      "export_sha256": "6730ad5aa6722b6fffdef754749a988cc3ed5652552d561c94aaedb0732723a8",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "configs/comparison-differences.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/comparison-differences.json",
+      "source_bytes": 713,
+      "source_sha256": "4caae6b3b6180b57aed641241e2b829ade2ca1f2faf041f772d036dcc37ddc22",
+      "export_bytes": 713,
+      "export_sha256": "4caae6b3b6180b57aed641241e2b829ade2ca1f2faf041f772d036dcc37ddc22",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "runs/qwen4-q4km-cpumoe18-32k-ssd/server-command.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/server-command.json",
+      "source_bytes": 780,
+      "source_sha256": "b222615f98bcdad3bc69d426dab2df9124961f1ceb6e75b2d4f9a546af75e617",
+      "export_bytes": 700,
+      "export_sha256": "b73f325ac8f74005bb46a653cc45eb9bd8a4f584848a8fa277a85550deec3c67",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "runs/qwen4-q4km-cpumoe18-32k-ssd/agent.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/agent.json",
+      "source_bytes": 838,
+      "source_sha256": "430b7cbad966232bdb8e7b493900e649dabbdb8178c98b6ed3e463cf00d99852",
+      "export_bytes": 838,
+      "export_sha256": "430b7cbad966232bdb8e7b493900e649dabbdb8178c98b6ed3e463cf00d99852",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-06-qwen4-q4km",
+      "source_relative_path": "runs/qwen4-q4km-cpumoe18-32k-ssd/base.json",
+      "destination": "results/2026-12-06-q4-k-m/configs/base.json",
+      "source_bytes": 1716,
+      "source_sha256": "eb3ffd82ceacdc0b0a749c6dcf4dd28406b18a7ad9a6fed4f741271ad665d9b3",
+      "export_bytes": 1428,
+      "export_sha256": "076ae3bd55d2ad92186473f08120c08186477fee97ec2bf294e5e2a98f979d55",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    },
+    {
+      "source_root": "2026-12-05-qwen4-iq2xs",
+      "source_relative_path": "RUNBOOK.md",
+      "destination": "RUNBOOK.md",
+      "source_bytes": 8292,
+      "source_sha256": "745d6a08ce075fc62db144bb678fd602a4034ad1ee271b0999afba095fe58163",
+      "export_bytes": 8284,
+      "export_sha256": "41bfd0806cb8eff5e20db530a967f76883449ad166a11bfe4455ef810534dd3e",
+      "transformation": "Filesystem roots replaced with documented placeholders; CSV CRLF normalized to LF; benchmark measurements and CSV cell values unchanged."
+    }
+  ]
+}

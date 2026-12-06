@@ -1,0 +1,68 @@
+{
+  "dataset": "aider-polyglot",
+  "version": "1.0",
+  "selection": "sorted Python task names, random.Random(42).sample(pool, 10), sorted output",
+  "pool_size": 34,
+  "tasks": [
+    {
+      "name": "polyglot_python_beer-song",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_beer-song"
+    },
+    {
+      "name": "polyglot_python_bottle-song",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_bottle-song"
+    },
+    {
+      "name": "polyglot_python_bowling",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_bowling"
+    },
+    {
+      "name": "polyglot_python_dot-dsl",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_dot-dsl"
+    },
+    {
+      "name": "polyglot_python_pig-latin",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_pig-latin"
+    },
+    {
+      "name": "polyglot_python_react",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_react"
+    },
+    {
+      "name": "polyglot_python_robot-name",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_robot-name"
+    },
+    {
+      "name": "polyglot_python_transpose",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_transpose"
+    },
+    {
+      "name": "polyglot_python_variable-length-quantity",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_variable-length-quantity"
+    },
+    {
+      "name": "polyglot_python_zipper",
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "f30b14415dd733c83627204bad0af69a89ceb46f",
+      "path": "datasets/aider_polyglot/polyglot_python_zipper"
+    }
+  ]
+}

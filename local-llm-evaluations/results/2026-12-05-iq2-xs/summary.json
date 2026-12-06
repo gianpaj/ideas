@@ -1,0 +1,370 @@
+{
+  "configuration": "qwen4-iq2xs-32k-ssd",
+  "completed": 10,
+  "verifier_passes": 3,
+  "clean_passes": 1,
+  "timeouts": 4,
+  "context_failures": 1,
+  "submitted_verifier_failures": 4,
+  "coding_decode_tps_median": 51.058625081837626,
+  "coding_decode_tps_samples": 91,
+  "coding_decode_tps_range": [
+    45.672584352325714,
+    69.94251029751415
+  ],
+  "http_counts": {
+    "200": 92,
+    "400": 1
+  },
+  "peak_gpu_mib": 12354,
+  "peak_server_rss_kib": 13019228,
+  "peak_server_swap_kib": 0,
+  "min_available_kib": 15245360,
+  "server_read_bytes_during_coding": 3014545408,
+  "system_swap_page_delta": {
+    "pswpin": 159374,
+    "pswpout": 10611
+  },
+  "latency_probes": [
+    {
+      "label": "arithmetic-repeat-0",
+      "wall_seconds": 0.44898193700646516,
+      "first_any_seconds": 0.3459501230099704,
+      "first_visible_text_seconds": 0.34595099301077425,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 50,
+        "prompt_ms": 344.337,
+        "prompt_per_token_ms": 6.88674,
+        "prompt_per_second": 145.2065854090615,
+        "predicted_n": 8,
+        "predicted_ms": 103.211,
+        "predicted_per_token_ms": 14.744428571428571,
+        "predicted_per_second": 67.82222825086473
+      },
+      "passed": true
+    },
+    {
+      "label": "arithmetic-repeat-1",
+      "wall_seconds": 0.16057452801032923,
+      "first_any_seconds": 0.05822603301203344,
+      "first_visible_text_seconds": 0.05822666300809942,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 46
+        }
+      },
+      "timings": {
+        "cache_n": 46,
+        "prompt_n": 4,
+        "prompt_ms": 56.884,
+        "prompt_per_token_ms": 14.221,
+        "prompt_per_second": 70.31854299978905,
+        "predicted_n": 8,
+        "predicted_ms": 102.394,
+        "predicted_per_token_ms": 14.627714285714287,
+        "predicted_per_second": 68.36338066683595
+      },
+      "passed": true
+    },
+    {
+      "label": "arithmetic-repeat-2",
+      "wall_seconds": 0.15842892100044992,
+      "first_any_seconds": 0.05829836300108582,
+      "first_visible_text_seconds": 0.05829870299203321,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 46
+        }
+      },
+      "timings": {
+        "cache_n": 46,
+        "prompt_n": 4,
+        "prompt_ms": 56.724,
+        "prompt_per_token_ms": 14.181,
+        "prompt_per_second": 70.51688879486638,
+        "predicted_n": 8,
+        "predicted_ms": 100.159,
+        "predicted_per_token_ms": 14.308428571428573,
+        "predicted_per_second": 69.88887668606915
+      },
+      "passed": true
+    },
+    {
+      "label": "spanish-instruction",
+      "wall_seconds": 0.1944291429972509,
+      "first_any_seconds": 0.13460554199991748,
+      "first_visible_text_seconds": 0.13460598200617824,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "prueba local correcta",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 41,
+        "total_tokens": 46,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "timings": {
+        "cache_n": 13,
+        "prompt_n": 28,
+        "prompt_ms": 108.185,
+        "prompt_per_token_ms": 3.86375,
+        "prompt_per_second": 258.8159171789065,
+        "predicted_n": 5,
+        "predicted_ms": 59.798,
+        "predicted_per_token_ms": 14.9495,
+        "predicted_per_second": 66.8918692932874
+      },
+      "passed": true
+    },
+    {
+      "label": "tool-call",
+      "wall_seconds": 0.6203659210004844,
+      "first_any_seconds": 0.3572949079971295,
+      "first_visible_text_seconds": null,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": 0.3572961879981449,
+      "text": "",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "arguments": "{\"city\":\"Madrid\"}"
+        }
+      ],
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 189,
+        "total_tokens": 215,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 189,
+        "prompt_ms": 243.53,
+        "prompt_per_token_ms": 1.2885185185185186,
+        "prompt_per_second": 776.085081920092,
+        "predicted_n": 26,
+        "predicted_ms": 350.153,
+        "predicted_per_token_ms": 14.006120000000001,
+        "predicted_per_second": 71.39736058237399
+      },
+      "passed": true
+    },
+    {
+      "label": "explanation-throughput",
+      "wall_seconds": 2.2084369040094316,
+      "first_any_seconds": 0.17319330100144725,
+      "first_visible_text_seconds": 0.17319384100846946,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "**GPU VRAM vs. System RAM**\n\nVRAM is high-bandwidth memory directly on the GPU, enabling the fast parallel computations needed for inference. System RAM is slower and accessed over the bus, but offers much larger capacity. When a model doesn't fit entirely in VRAM, layers can offload to system RAM, but this drastically slows generation.\n\n**Why a small model can still OOM**\n\nThe model file size only represents the weights. Running inference also requires memory for the KV cache (which grows with context length), intermediate activations, CUDA overhead, and framework buffers. A 4GB model with a long context window can easily consume 8GB+ of VRAM total, exceeding what's available.",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 65,
+        "total_tokens": 212,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "timings": {
+        "cache_n": 13,
+        "prompt_n": 52,
+        "prompt_ms": 133.043,
+        "prompt_per_token_ms": 2.558519230769231,
+        "prompt_per_second": 390.85107822283015,
+        "predicted_n": 147,
+        "predicted_ms": 2035.056,
+        "predicted_per_token_ms": 13.938739726027398,
+        "predicted_per_second": 71.7424975037542
+      },
+      "passed": true
+    }
+  ],
+  "longer_probe": {
+    "wall_seconds": 4.356301838008221,
+    "first_visible_text_seconds": 4.336956233004457,
+    "text": "READY",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 7648,
+      "total_tokens": 7650,
+      "prompt_tokens_details": {
+        "cached_tokens": 13
+      }
+    },
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 7635,
+      "prompt_ms": 4310.133,
+      "prompt_per_token_ms": 0.5645229862475442,
+      "prompt_per_second": 1771.4070540282632,
+      "predicted_n": 2,
+      "predicted_ms": 19.308,
+      "predicted_per_token_ms": 19.308,
+      "predicted_per_second": 51.79200331468821
+    }
+  },
+  "task_source_files_reverified": 116,
+  "historical_task_checksums_match": true,
+  "comparison": [
+    {
+      "configuration": "inkling-sq10-128k",
+      "verifier_passes": 2,
+      "clean_passes": 0,
+      "context": 131072,
+      "reasoning_effort": "medium"
+    },
+    {
+      "configuration": "qwen-iq3xxs-128k",
+      "verifier_passes": 3,
+      "clean_passes": 0,
+      "context": 131072,
+      "reasoning_effort": "medium"
+    },
+    {
+      "configuration": "inkling-sq15-128k",
+      "verifier_passes": 0,
+      "clean_passes": 0,
+      "context": 131072,
+      "reasoning_effort": "medium"
+    },
+    {
+      "configuration": "qwen4-iq2xs-32k-ssd",
+      "verifier_passes": 3,
+      "clean_passes": 1,
+      "context": 32768,
+      "reasoning_effort": "high"
+    }
+  ],
+  "task_rows": [
+    {
+      "task": "polyglot_python_beer-song",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "verifier_failure",
+      "exit_status": "Submitted",
+      "agent_seconds": 61.648331,
+      "task_checksum": "323970d20976abc7739572701fd51f4b94c2c23ac74708b45f88e6b639e096e0"
+    },
+    {
+      "task": "polyglot_python_bottle-song",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "verifier_failure",
+      "exit_status": "Submitted",
+      "agent_seconds": 96.936452,
+      "task_checksum": "e3034dec9ac4860075637ca23c0f25972f7b8dfcf97a295d82305cff4c6b1432"
+    },
+    {
+      "task": "polyglot_python_bowling",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.003863,
+      "task_checksum": "ee2e381dfde8b2b7679b92c5091f685b0c637e7317a84a3b0815942089e6879d"
+    },
+    {
+      "task": "polyglot_python_dot-dsl",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "verifier_failure",
+      "exit_status": "Submitted",
+      "agent_seconds": 167.639701,
+      "task_checksum": "c407d8ddd6bbc74e43e5fb64b24f0328c64559409ac922af163222ab833f5be4"
+    },
+    {
+      "task": "polyglot_python_pig-latin",
+      "verifier_pass": true,
+      "clean_pass": false,
+      "category": "context_limit",
+      "exit_status": "ContextWindowExceededError",
+      "agent_seconds": 161.809064,
+      "task_checksum": "0d74c52b48739cf93483fc2356f163b3f39886bc348ccd522739a6f82c0835f4"
+    },
+    {
+      "task": "polyglot_python_react",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.00349,
+      "task_checksum": "7b9356db0d4b70f74b9ea586ab69a4572b7ff035e9cf8fd035d868b174b505bb"
+    },
+    {
+      "task": "polyglot_python_robot-name",
+      "verifier_pass": true,
+      "clean_pass": true,
+      "category": "clean_pass",
+      "exit_status": "Submitted",
+      "agent_seconds": 16.236192,
+      "task_checksum": "4f01f8cde23b7ba1e1d4d3c948ef83674e3920a241fae16063cdd7b5f1b47d70"
+    },
+    {
+      "task": "polyglot_python_transpose",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.000798,
+      "task_checksum": "b2b0ffd14fc21f32f25b56b301e48e448328212e2aaf35a4db9deb31dd17a3df"
+    },
+    {
+      "task": "polyglot_python_variable-length-quantity",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "verifier_failure",
+      "exit_status": "Submitted",
+      "agent_seconds": 24.605862,
+      "task_checksum": "75b821285e4d58f274fcaa349d3d2d5c19c6d8b644d37914e69a5767b1c00110"
+    },
+    {
+      "task": "polyglot_python_zipper",
+      "verifier_pass": true,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.019209,
+      "task_checksum": "fa97d041cae18399b5c98cb5e2ea944e6d30515cbcde8a859e4f0a5fe9cd4508"
+    }
+  ],
+  "cleanup_gpu_mib": 2,
+  "notes": [
+    "Generated-token decode includes hidden reasoning, excludes prefill/tool/container overhead; successful API responses with >20 generated tokens only.",
+    "First-text arithmetic repeats reuse46cached tokens; not uncached TTFT and not disk-cold startup.",
+    "Process read_bytes during coding is real storage I/O but does not identify PLE vs other memory-mapped pages; machine-wide swap changes are not model-only.",
+    "Same task/scaffold/time/step budgets as prior; 32K vs128K context and high vsmedium effort are material comparison differences."
+  ]
+}

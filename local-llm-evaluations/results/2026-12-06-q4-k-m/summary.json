@@ -1,0 +1,376 @@
+{
+  "configuration": "qwen4-q4km-cpumoe18-32k-ssd",
+  "completed": 10,
+  "verifier_passes": 2,
+  "clean_passes": 2,
+  "timeouts": 8,
+  "context_failures": 0,
+  "submitted_verifier_failures": 0,
+  "coding_decode_tps_median": 39.31020049642386,
+  "coding_decode_tps_samples": 66,
+  "coding_decode_tps_range": [
+    35.16955960892548,
+    47.61597714433097
+  ],
+  "http_counts": {
+    "200": 66,
+    "502": 1,
+    "503": 1
+  },
+  "peak_gpu_mib": 14436,
+  "peak_server_rss_kib": 23010792,
+  "peak_server_swap_kib": 210500,
+  "min_available_kib": 22698200,
+  "server_read_bytes_during_coding": 5806886912,
+  "system_swap_page_delta": {
+    "pswpin": 284040,
+    "pswpout": 20115
+  },
+  "latency_probes": [
+    {
+      "label": "arithmetic-repeat-0",
+      "wall_seconds": 2.4847720809921157,
+      "first_any_seconds": 2.222683000989491,
+      "first_visible_text_seconds": 2.2226837409834843,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 50,
+        "prompt_ms": 2207.991,
+        "prompt_per_token_ms": 44.159819999999996,
+        "prompt_per_second": 22.64501983930188,
+        "predicted_n": 8,
+        "predicted_ms": 261.493,
+        "predicted_per_token_ms": 37.356142857142856,
+        "predicted_per_second": 26.769359026819075
+      },
+      "passed": true
+    },
+    {
+      "label": "arithmetic-repeat-1",
+      "wall_seconds": 0.22484497100231238,
+      "first_any_seconds": 0.07510115701006725,
+      "first_visible_text_seconds": 0.07510158699005842,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 46
+        }
+      },
+      "timings": {
+        "cache_n": 46,
+        "prompt_n": 4,
+        "prompt_ms": 73.326,
+        "prompt_per_token_ms": 18.3315,
+        "prompt_per_second": 54.55090963641819,
+        "predicted_n": 8,
+        "predicted_ms": 149.725,
+        "predicted_per_token_ms": 21.389285714285712,
+        "predicted_per_second": 46.75237936216397
+      },
+      "passed": true
+    },
+    {
+      "label": "arithmetic-repeat-2",
+      "wall_seconds": 0.2258338690153323,
+      "first_any_seconds": 0.07357146902359091,
+      "first_visible_text_seconds": 0.07357178902020678,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "{\"answer\": 42}",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 50,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 46
+        }
+      },
+      "timings": {
+        "cache_n": 46,
+        "prompt_n": 4,
+        "prompt_ms": 71.999,
+        "prompt_per_token_ms": 17.99975,
+        "prompt_per_second": 55.55632717121072,
+        "predicted_n": 8,
+        "predicted_ms": 152.231,
+        "predicted_per_token_ms": 21.747285714285713,
+        "predicted_per_second": 45.9827498998233
+      },
+      "passed": true
+    },
+    {
+      "label": "spanish-instruction",
+      "wall_seconds": 0.6655271869967692,
+      "first_any_seconds": 0.5054794999887235,
+      "first_visible_text_seconds": 0.5054798399796709,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "prueba local correcta",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 41,
+        "total_tokens": 46,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "timings": {
+        "cache_n": 13,
+        "prompt_n": 28,
+        "prompt_ms": 463.585,
+        "prompt_per_token_ms": 16.556607142857143,
+        "prompt_per_second": 60.398848107682525,
+        "predicted_n": 5,
+        "predicted_ms": 159.276,
+        "predicted_per_token_ms": 39.819,
+        "predicted_per_second": 25.113639217459
+      },
+      "passed": true
+    },
+    {
+      "label": "tool-call",
+      "wall_seconds": 2.226691944000777,
+      "first_any_seconds": 1.810310308006592,
+      "first_visible_text_seconds": null,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": 1.8103114679979626,
+      "text": "",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "arguments": "{\"city\":\"Madrid\"}"
+        }
+      ],
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 189,
+        "total_tokens": 215,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 189,
+        "prompt_ms": 1604.093,
+        "prompt_per_token_ms": 8.48726455026455,
+        "prompt_per_second": 117.82359252237869,
+        "predicted_n": 26,
+        "predicted_ms": 561.919,
+        "predicted_per_token_ms": 22.47676,
+        "predicted_per_second": 44.49039808228588
+      },
+      "passed": true
+    },
+    {
+      "label": "explanation-throughput",
+      "wall_seconds": 3.630336959991837,
+      "first_any_seconds": 0.6346729279903229,
+      "first_visible_text_seconds": 0.6346733079990372,
+      "first_reasoning_seconds": null,
+      "first_tool_seconds": null,
+      "text": "When running a local language model, **system RAM** holds the model file initially and handles CPU-side operations, while **GPU VRAM** stores the model weights actively being used for inference. However, a model smaller than your VRAM can still cause out-of-memory errors because the GPU needs additional memory beyond just the weights. This includes the **KV cache** (key-value attention buffers that grow with context length), **intermediate activations** during computation, and **CUDA overhead**. Longer context windows dramatically increase KV cache size. Additionally, framework overhead and memory fragmentation reduce usable VRAM. So the actual memory requirement is model size plus context-dependent buffers, not just the file size alone.",
+      "tool_calls": [],
+      "usage": {
+        "completion_tokens": 138,
+        "prompt_tokens": 65,
+        "total_tokens": 203,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "timings": {
+        "cache_n": 13,
+        "prompt_n": 52,
+        "prompt_ms": 592.735,
+        "prompt_per_token_ms": 11.39875,
+        "prompt_per_second": 87.72891764447856,
+        "predicted_n": 138,
+        "predicted_ms": 2995.489,
+        "predicted_per_token_ms": 21.864883211678833,
+        "predicted_per_second": 45.73543751955023
+      },
+      "passed": true
+    }
+  ],
+  "longer_probe": {
+    "wall_seconds": 18.85909527799231,
+    "first_visible_text_seconds": 18.831905102997553,
+    "text": "READY",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 7648,
+      "total_tokens": 7650,
+      "prompt_tokens_details": {
+        "cached_tokens": 13
+      }
+    },
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 7635,
+      "prompt_ms": 18805.673,
+      "prompt_per_token_ms": 2.463087491814014,
+      "prompt_per_second": 405.99451027357543,
+      "predicted_n": 2,
+      "predicted_ms": 26.943,
+      "predicted_per_token_ms": 26.943,
+      "predicted_per_second": 37.11539175295995
+    }
+  },
+  "task_source_files_reverified": 116,
+  "historical_task_checksums_match": true,
+  "comparison": [
+    {
+      "configuration": "qwen4-iq2xs-32k-ssd",
+      "verifier_passes": 3,
+      "clean_passes": 1,
+      "context": 32768,
+      "reasoning_effort": "high"
+    },
+    {
+      "configuration": "qwen4-q4km-cpumoe18-32k-ssd",
+      "verifier_passes": 2,
+      "clean_passes": 2,
+      "context": 32768,
+      "reasoning_effort": "high"
+    }
+  ],
+  "task_rows": [
+    {
+      "task": "polyglot_python_beer-song",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.010748,
+      "task_checksum": "323970d20976abc7739572701fd51f4b94c2c23ac74708b45f88e6b639e096e0"
+    },
+    {
+      "task": "polyglot_python_bottle-song",
+      "verifier_pass": true,
+      "clean_pass": true,
+      "category": "clean_pass",
+      "exit_status": "Submitted",
+      "agent_seconds": 176.13776,
+      "task_checksum": "e3034dec9ac4860075637ca23c0f25972f7b8dfcf97a295d82305cff4c6b1432"
+    },
+    {
+      "task": "polyglot_python_bowling",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.055559,
+      "task_checksum": "ee2e381dfde8b2b7679b92c5091f685b0c637e7317a84a3b0815942089e6879d"
+    },
+    {
+      "task": "polyglot_python_dot-dsl",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.039399,
+      "task_checksum": "c407d8ddd6bbc74e43e5fb64b24f0328c64559409ac922af163222ab833f5be4"
+    },
+    {
+      "task": "polyglot_python_pig-latin",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.091838,
+      "task_checksum": "0d74c52b48739cf93483fc2356f163b3f39886bc348ccd522739a6f82c0835f4"
+    },
+    {
+      "task": "polyglot_python_react",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.024047,
+      "task_checksum": "7b9356db0d4b70f74b9ea586ab69a4572b7ff035e9cf8fd035d868b174b505bb"
+    },
+    {
+      "task": "polyglot_python_robot-name",
+      "verifier_pass": true,
+      "clean_pass": true,
+      "category": "clean_pass",
+      "exit_status": "Submitted",
+      "agent_seconds": 100.05869,
+      "task_checksum": "4f01f8cde23b7ba1e1d4d3c948ef83674e3920a241fae16063cdd7b5f1b47d70"
+    },
+    {
+      "task": "polyglot_python_transpose",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.083652,
+      "task_checksum": "b2b0ffd14fc21f32f25b56b301e48e448328212e2aaf35a4db9deb31dd17a3df"
+    },
+    {
+      "task": "polyglot_python_variable-length-quantity",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.051956,
+      "task_checksum": "75b821285e4d58f274fcaa349d3d2d5c19c6d8b644d37914e69a5767b1c00110"
+    },
+    {
+      "task": "polyglot_python_zipper",
+      "verifier_pass": false,
+      "clean_pass": false,
+      "category": "timeout",
+      "exit_status": "",
+      "agent_seconds": 180.056102,
+      "task_checksum": "fa97d041cae18399b5c98cb5e2ea944e6d30515cbcde8a859e4f0a5fe9cd4508"
+    }
+  ],
+  "cleanup_gpu_mib": 2,
+  "notes": [
+    "Generated-token decode includes hidden reasoning, excludes prefill/tools/container work; successful API responses with>20generatedtokens only.",
+    "Arithmetic repeats reuse46cached tokens; not uncached TTFT or OS-cold startup.",
+    "Process read_bytes is real storage I/O but does not identify PLE versus experts or other mmap pages; machine-wide swap changes are not model-only.",
+    "BothQwen4runs use32K/high and identical tasks/budgets, but Q4 needs18CPUexpertlayers and smaller prompt/checkpoint caches; not a precision-only controlled experiment."
+  ],
+  "comparison_differences": {
+    "quant": "UD-Q4_K_M",
+    "cpu_moe_layers": 18,
+    "gpu_tensor_gib_estimate": 13.4445,
+    "host_expert_gib_estimate": 8.03125,
+    "context": 32768,
+    "ple_mode": "lazy SSD mmap CPU override",
+    "cache_ram_mib": 1024,
+    "context_checkpoints": 8,
+    "differences_from_iq2": [
+      "4-bit main weights instead of IQ2_XS",
+      "18CPU expert layers instead of all experts GPU",
+      "CPU prompt cache1024MiB instead of default8192MiB",
+      "8context checkpoints instead of default32"
+    ],
+    "why_cache_changed": "Host exec memory limit and additional8GiBCPUexperts; reduces preventable host cache pressure. This affects timing/cache behavior and is not an identical-settings comparison.",
+    "task_budgets_changed": false
+  },
+  "coding_decode_slowdown_percent": 23.00967675213187
+}

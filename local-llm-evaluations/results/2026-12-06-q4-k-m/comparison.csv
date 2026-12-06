@@ -1,0 +1,11 @@
+task,iq2_verifier_pass,iq2_clean_pass,iq2_seconds,q4_verifier_pass,q4_clean_pass,q4_seconds,q4_category
+polyglot_python_beer-song,False,False,61.648331,False,False,180.010748,timeout
+polyglot_python_bottle-song,False,False,96.936452,True,True,176.13776,clean_pass
+polyglot_python_bowling,False,False,180.003863,False,False,180.055559,timeout
+polyglot_python_dot-dsl,False,False,167.639701,False,False,180.039399,timeout
+polyglot_python_pig-latin,True,False,161.809064,False,False,180.091838,timeout
+polyglot_python_react,False,False,180.00349,False,False,180.024047,timeout
+polyglot_python_robot-name,True,True,16.236192,True,True,100.05869,clean_pass
+polyglot_python_transpose,False,False,180.000798,False,False,180.083652,timeout
+polyglot_python_variable-length-quantity,False,False,24.605862,False,False,180.051956,timeout
+polyglot_python_zipper,True,False,180.019209,False,False,180.056102,timeout

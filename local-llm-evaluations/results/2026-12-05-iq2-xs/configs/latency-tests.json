@@ -1,0 +1,64 @@
+[
+  {
+    "name": "arithmetic-json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 6 times 7? Return exactly a JSON object with one key answer whose value is the integer result. No markdown."
+      }
+    ],
+    "max_tokens": 64
+  },
+  {
+    "name": "spanish-instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Responde exactamente con estas tres palabras, sin puntuacion ni explicacion: prueba local correcta"
+      }
+    ],
+    "max_tokens": 32
+  },
+  {
+    "name": "tool-call",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use get_weather to look up the weather in Madrid. Do not guess the weather."
+      }
+    ],
+    "max_tokens": 100,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get current weather for a city.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "city"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto"
+  },
+  {
+    "name": "explanation-throughput",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In about 100 words, explain the difference between GPU VRAM and system RAM when running a local language model. Explain why a model file smaller than VRAM can still run out of GPU memory."
+      }
+    ],
+    "max_tokens": 180
+  }
+]
